@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 194" width="1040" height="194" role="img" aria-labelledby="title desc">
+  <title id="title">How PassOnce works</title>
+  <desc id="desc">Reception issues a timed pass. Staff scan it at a checkpoint. SQLite checks its status and destination. A successful check uses the pass. The database records the result.</desc>
+  <rect width="1040" height="194" rx="18" fill="#142d3d"/>
+  <g fill="none" stroke="#497080" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M176 56H344m-9-7 9 7-9 7M436 56H604m-9-7 9 7-9 7M696 56H864m-9-7 9 7-9 7"/>
+  </g>
+  <g stroke="#89e4c6" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(108,34)">
+      <path d="M2 2H17V17H2ZM27 2H42V17H27ZM2 27H17V42H2Z"/>
+      <path d="M27 34l6 6 11-14"/>
+    </g>
+    <g transform="translate(368,34)">
+      <path d="M2 14V5Q2 2 5 2H14M30 2H39Q42 2 42 5V14M42 30V39Q42 42 39 42H30M14 42H5Q2 42 2 39V30M2 22H42"/>
+    </g>
+    <g transform="translate(628,34)">
+      <path d="M22 1Q32 7 40 8V19Q40 35 22 44Q4 35 4 19V8Q12 7 22 1Z"/>
+      <path d="M14 22l6 6 10-12"/>
+    </g>
+    <g transform="translate(888,34)">
+      <ellipse cx="22" cy="8" rx="19" ry="7"/>
+      <path d="M3 8V36C3 45 41 45 41 36V8M3 22C3 31 41 31 41 22"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
+    <g fill="#ffffff" font-size="23" font-weight="600">
+      <text x="130" y="119">Issue</text><text x="390" y="119">Scan</text>
+      <text x="650" y="119">Verify</text><text x="910" y="119">Record</text>
+    </g>
+    <g fill="#c2dbe5" font-size="17">
+      <text x="130" y="151">Set location and expiry</text><text x="390" y="151">Read QR or enter code</text>
+      <text x="650" y="151">Check pass and desk</text><text x="910" y="151">Log the decision</text>
+    </g>
+  </g>
+</svg>

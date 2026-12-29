@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="660" viewBox="0 0 960 660" role="img" aria-labelledby="title desc">
+  <title id="title">PassOnce checkpoint decision flowchart</title>
+  <desc id="desc">Look up the code in SQLite. Deny unknown, used, revoked or expired passes. Deny a pass at the wrong desk without using it. Only a successful check marks the pass as used. Log each decision.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#537183"/></marker>
+  </defs>
+  <rect width="960" height="660" rx="18" fill="#f0f5f7"/>
+  <g stroke="#537183" fill="none" stroke-width="2.1" marker-end="url(#arrow)">
+    <path d="M251 77V111"/>
+    <path d="M251 215V251"/>
+    <path d="M251 355V391"/>
+    <path d="M251 495V535"/>
+    <path d="M438 164H555"/>
+    <path d="M438 304H555"/>
+    <path d="M438 444H555"/>
+    <path d="M862 164H905V575H865"/>
+    <path d="M862 304H905"/>
+    <path d="M862 444H905"/>
+    <path d="M405 575H555"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#142d3d">
+    <rect x="97" y="23" width="308" height="54" rx="27" fill="#142d3d"/>
+    <text x="251" y="57" font-size="20" font-weight="600" fill="#ffffff">Look up the pass code</text>
+    <g stroke="#7b9bae" stroke-width="1.8" fill="#ffffff">
+      <path d="M64 164L251 113L438 164L251 215Z"/>
+      <path d="M64 304L251 253L438 304L251 355Z"/>
+      <path d="M64 444L251 393L438 444L251 495Z"/>
+    </g>
+    <g font-size="19" font-weight="600">
+      <text x="251" y="170">Code found?</text>
+      <text x="251" y="310">Still active?</text>
+      <text x="251" y="450">Correct desk?</text>
+    </g>
+    <g font-size="17" font-weight="600" fill="#056a5d">
+      <text x="283" y="238">Yes</text><text x="283" y="378">Yes</text><text x="283" y="519">Yes</text>
+    </g>
+    <g font-size="17" font-weight="600" fill="#a43526">
+      <text x="498" y="153">No</text><text x="498" y="293">No</text><text x="498" y="433">No</text>
+    </g>
+    <g fill="#ffede6" stroke="#eabeab" stroke-width="1.4">
+      <rect x="557" y="125" width="305" height="78" rx="11"/>
+      <rect x="557" y="265" width="305" height="78" rx="11"/>
+      <rect x="557" y="405" width="305" height="78" rx="11"/>
+    </g>
+    <g font-size="20" font-weight="600" fill="#96311f">
+      <text x="709" y="158">Deny entry</text><text x="709" y="298">Deny entry</text>
+      <text x="709" y="438">Deny at this desk</text>
+    </g>
+    <g font-size="17">
+      <text x="709" y="183">Unknown code</text>
+      <text x="709" y="323">Used, revoked or expired</text>
+      <text x="709" y="463">Pass stays active</text>
+    </g>
+    <rect x="97" y="537" width="308" height="76" rx="11" fill="#056a5d"/>
+    <text x="251" y="569" font-size="20" font-weight="600" fill="#fff">Grant entry</text>
+    <text x="251" y="594" font-size="17" fill="#e3fff5">Mark the pass as used</text>
+    <rect x="557" y="537" width="305" height="76" rx="11" fill="#142d3d"/>
+    <text x="709" y="569" font-size="20" font-weight="600" fill="#fff">Save the decision</text>
+    <text x="709" y="594" font-size="17" fill="#d0e1e9">Time, desk and result</text>
+  </g>
+</svg>
